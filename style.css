@@ -1,0 +1,34 @@
+body {
+background-color: #f2f2f2;
+font-family: Arial;
+text-align: center;
+margin: 20px;
+padding: 20px;
+}
+
+h1 {
+color: blue;
+font-size: 30px;
+line-height: 1.5;
+}
+
+p {
+color: black;
+font-size: 18px;
+margin: 15px;
+padding: 10px;
+}
+
+img {
+margin: 20px;
+padding: 5px;
+}
+
+a {
+color: green;
+}
+
+button {
+margin: 5px;
+padding: 10px;
+}
